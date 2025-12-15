@@ -35,9 +35,9 @@ const Contact = () => {
       <div className="contact-content">
         <div className="contact-info">
           <h2>Get in Touch</h2>
-          <p>Email: romatua@myapp.com</p>
+          <p>Email: info@myapp.com</p>
           <p>Phone: +62 812-3456-7890</p>
-          <p>Address: Medan, Indonesia</p>
+          <p>Address: Jakarta, Indonesia</p>
         </div>
 
         <form onSubmit={handleSubmit} className="contact-form">
